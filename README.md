@@ -24,12 +24,12 @@
 ![GitHub Contribution Graph](https://ghchart.rshah.org/Minoo7)
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#48](https://github.com/Plana-Solutions/t3-plana/pull/48#issuecomment-7568411633) in [Plana-Solutions/t3-plana](https://github.com/Plana-Solutions/t3-plana)
-2. 🎉 Merged PR [#48](https://github.com/Plana-Solutions/t3-plana/pull/48) in [Plana-Solutions/t3-plana](https://github.com/Plana-Solutions/t3-plana)
-3. 🗣 Commented on [#48](https://github.com/Plana-Solutions/t3-plana/pull/48#issuecomment-7568824834) in [Plana-Solutions/t3-plana](https://github.com/Plana-Solutions/t3-plana)
-4. 💪 Opened PR [#48](https://github.com/Plana-Solutions/t3-plana/pull/48) in [Plana-Solutions/t3-plana](https://github.com/Plana-Solutions/t3-plana)
-5. 🎉 Merged PR [#47](https://github.com/Plana-Solutions/t3-plana/pull/47) in [Plana-Solutions/t3-plana](https://github.com/Plana-Solutions/t3-plana)
-6. 💪 Opened PR [#47](https://github.com/Plana-Solutions/t3-plana/pull/47) in [Plana-Solutions/t3-plana](https://github.com/Plana-Solutions/t3-plana)
+1. 🗣 Commented on [#49](https://github.com/Plana-Solutions/t3-plana/pull/49#issuecomment-7601822228) in [Plana-Solutions/t3-plana](https://github.com/Plana-Solutions/t3-plana)
+2. 🎉 Merged PR [#51](https://github.com/Plana-Solutions/t3-plana/pull/51) in [Plana-Solutions/t3-plana](https://github.com/Plana-Solutions/t3-plana)
+3. 🗣 Commented on [#51](https://github.com/Plana-Solutions/t3-plana/pull/51#issuecomment-7600614455) in [Plana-Solutions/t3-plana](https://github.com/Plana-Solutions/t3-plana)
+4. 🗣 Commented on [#51](https://github.com/Plana-Solutions/t3-plana/pull/51#issuecomment-7600455160) in [Plana-Solutions/t3-plana](https://github.com/Plana-Solutions/t3-plana)
+5. 🗣 Commented on [#1](https://github.com/Plana-Solutions/t3-plana/pull/1#issuecomment-7597158679) in [Plana-Solutions/t3-plana](https://github.com/Plana-Solutions/t3-plana)
+6. 🗣 Commented on [#51](https://github.com/Plana-Solutions/t3-plana/pull/51#issuecomment-7599839937) in [Plana-Solutions/t3-plana](https://github.com/Plana-Solutions/t3-plana)
 <!--END_SECTION:activity-->
 
 ## GitHub Stats
