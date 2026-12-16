@@ -24,12 +24,12 @@
 ![GitHub Contribution Graph](https://ghchart.rshah.org/Minoo7)
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#66](https://github.com/Plana-Solutions/t3-plana/pull/66#issuecomment-7736986649) in [Plana-Solutions/t3-plana](https://github.com/Plana-Solutions/t3-plana)
-2. 🗣 Commented on [#82](https://github.com/Plana-Solutions/t3-plana/pull/82#issuecomment-7736975734) in [Plana-Solutions/t3-plana](https://github.com/Plana-Solutions/t3-plana)
-3. 💪 Opened PR [#83](https://github.com/Plana-Solutions/t3-plana/pull/83) in [Plana-Solutions/t3-plana](https://github.com/Plana-Solutions/t3-plana)
-4. 🗣 Commented on [#82](https://github.com/Plana-Solutions/t3-plana/pull/82#issuecomment-7736637660) in [Plana-Solutions/t3-plana](https://github.com/Plana-Solutions/t3-plana)
-5. 💪 Opened PR [#82](https://github.com/Plana-Solutions/t3-plana/pull/82) in [Plana-Solutions/t3-plana](https://github.com/Plana-Solutions/t3-plana)
-6. 💪 Opened PR [#81](https://github.com/Plana-Solutions/t3-plana/pull/81) in [Plana-Solutions/t3-plana](https://github.com/Plana-Solutions/t3-plana)
+1. 🗣 Commented on [#66](https://github.com/Plana-Solutions/t3-plana/pull/66#issuecomment-7762425834) in [Plana-Solutions/t3-plana](https://github.com/Plana-Solutions/t3-plana)
+2. 🗣 Commented on [#85](https://github.com/Plana-Solutions/t3-plana/pull/85#issuecomment-7762146976) in [Plana-Solutions/t3-plana](https://github.com/Plana-Solutions/t3-plana)
+3. 🗣 Commented on [#85](https://github.com/Plana-Solutions/t3-plana/pull/85#issuecomment-7761609515) in [Plana-Solutions/t3-plana](https://github.com/Plana-Solutions/t3-plana)
+4. 🗣 Commented on [#85](https://github.com/Plana-Solutions/t3-plana/pull/85#issuecomment-7761254273) in [Plana-Solutions/t3-plana](https://github.com/Plana-Solutions/t3-plana)
+5. 🗣 Commented on [#86](https://github.com/Plana-Solutions/t3-plana/pull/86#issuecomment-7761008238) in [Plana-Solutions/t3-plana](https://github.com/Plana-Solutions/t3-plana)
+6. 🗣 Commented on [#86](https://github.com/Plana-Solutions/t3-plana/pull/86#issuecomment-7760651056) in [Plana-Solutions/t3-plana](https://github.com/Plana-Solutions/t3-plana)
 <!--END_SECTION:activity-->
 
 ## GitHub Stats
