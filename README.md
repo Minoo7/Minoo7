@@ -24,12 +24,12 @@
 ![GitHub Contribution Graph](https://ghchart.rshah.org/Minoo7)
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#1582](https://github.com/nanocodexyz/nanocode/pull/1582) in [nanocodexyz/nanocode](https://github.com/nanocodexyz/nanocode)
-2. 💪 Opened PR [#333](https://github.com/nanocodexyz/nanocode-ts/pull/333) in [nanocodexyz/nanocode-ts](https://github.com/nanocodexyz/nanocode-ts)
-3. 💪 Opened PR [#1581](https://github.com/nanocodexyz/nanocode/pull/1581) in [nanocodexyz/nanocode](https://github.com/nanocodexyz/nanocode)
-4. 💪 Opened PR [#1580](https://github.com/nanocodexyz/nanocode/pull/1580) in [nanocodexyz/nanocode](https://github.com/nanocodexyz/nanocode)
-5. 🎉 Merged PR [#105](https://github.com/Plana-Solutions/t3-plana/pull/105) in [Plana-Solutions/t3-plana](https://github.com/Plana-Solutions/t3-plana)
-6. 💪 Opened PR [#105](https://github.com/Plana-Solutions/t3-plana/pull/105) in [Plana-Solutions/t3-plana](https://github.com/Plana-Solutions/t3-plana)
+1. 💪 Opened PR [#1586](https://github.com/nanocodexyz/nanocode/pull/1586) in [nanocodexyz/nanocode](https://github.com/nanocodexyz/nanocode)
+2. 💪 Opened PR [#106](https://github.com/Plana-Solutions/t3-plana/pull/106) in [Plana-Solutions/t3-plana](https://github.com/Plana-Solutions/t3-plana)
+3. 💪 Opened PR [#1582](https://github.com/nanocodexyz/nanocode/pull/1582) in [nanocodexyz/nanocode](https://github.com/nanocodexyz/nanocode)
+4. 💪 Opened PR [#333](https://github.com/nanocodexyz/nanocode-ts/pull/333) in [nanocodexyz/nanocode-ts](https://github.com/nanocodexyz/nanocode-ts)
+5. 💪 Opened PR [#1581](https://github.com/nanocodexyz/nanocode/pull/1581) in [nanocodexyz/nanocode](https://github.com/nanocodexyz/nanocode)
+6. 💪 Opened PR [#1580](https://github.com/nanocodexyz/nanocode/pull/1580) in [nanocodexyz/nanocode](https://github.com/nanocodexyz/nanocode)
 <!--END_SECTION:activity-->
 
 ## GitHub Stats
