@@ -24,12 +24,12 @@
 ![GitHub Contribution Graph](https://ghchart.rshah.org/Minoo7)
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#1](https://github.com/CoreyHayward/AccountHop-for-AWS/pull/1) in [CoreyHayward/AccountHop-for-AWS](https://github.com/CoreyHayward/AccountHop-for-AWS)
-2. 🎉 Merged PR [#3440](https://github.com/alchemy-run/distilled/pull/3440) in [alchemy-run/distilled](https://github.com/alchemy-run/distilled)
-3. 🗣 Commented on [#97](https://github.com/Plana-Solutions/t3-plana/pull/97#issuecomment-7866078349) in [Plana-Solutions/t3-plana](https://github.com/Plana-Solutions/t3-plana)
-4. 🗣 Commented on [#66](https://github.com/Plana-Solutions/t3-plana/pull/66#issuecomment-7865362374) in [Plana-Solutions/t3-plana](https://github.com/Plana-Solutions/t3-plana)
-5. 💪 Opened PR [#104](https://github.com/Plana-Solutions/t3-plana/pull/104) in [Plana-Solutions/t3-plana](https://github.com/Plana-Solutions/t3-plana)
-6. 🗣 Commented on [#66](https://github.com/Plana-Solutions/t3-plana/pull/66#issuecomment-7857887713) in [Plana-Solutions/t3-plana](https://github.com/Plana-Solutions/t3-plana)
+1. 💪 Opened PR [#1582](https://github.com/nanocodexyz/nanocode/pull/1582) in [nanocodexyz/nanocode](https://github.com/nanocodexyz/nanocode)
+2. 💪 Opened PR [#333](https://github.com/nanocodexyz/nanocode-ts/pull/333) in [nanocodexyz/nanocode-ts](https://github.com/nanocodexyz/nanocode-ts)
+3. 💪 Opened PR [#1581](https://github.com/nanocodexyz/nanocode/pull/1581) in [nanocodexyz/nanocode](https://github.com/nanocodexyz/nanocode)
+4. 💪 Opened PR [#1580](https://github.com/nanocodexyz/nanocode/pull/1580) in [nanocodexyz/nanocode](https://github.com/nanocodexyz/nanocode)
+5. 🎉 Merged PR [#105](https://github.com/Plana-Solutions/t3-plana/pull/105) in [Plana-Solutions/t3-plana](https://github.com/Plana-Solutions/t3-plana)
+6. 💪 Opened PR [#105](https://github.com/Plana-Solutions/t3-plana/pull/105) in [Plana-Solutions/t3-plana](https://github.com/Plana-Solutions/t3-plana)
 <!--END_SECTION:activity-->
 
 ## GitHub Stats
