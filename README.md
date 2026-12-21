@@ -24,12 +24,12 @@
 ![GitHub Contribution Graph](https://ghchart.rshah.org/Minoo7)
 
 <!--START_SECTION:activity-->
-1. 🚀 Published release [nanocode-ts 2019262](https://github.com/Plana-Solutions/nanocode-ts/releases/tag/build-2019262) in [Plana-Solutions/nanocode-ts](https://github.com/Plana-Solutions/nanocode-ts)
-2. 🚀 Published release [nanocode-ts WASM fe220db758c904459383](https://github.com/Plana-Solutions/nanocode-ts/releases/tag/wasm-fe220db758c904459383) in [Plana-Solutions/nanocode-ts](https://github.com/Plana-Solutions/nanocode-ts)
-3. 💪 Opened PR [#1586](https://github.com/nanocodexyz/nanocode/pull/1586) in [nanocodexyz/nanocode](https://github.com/nanocodexyz/nanocode)
-4. 💪 Opened PR [#106](https://github.com/Plana-Solutions/t3-plana/pull/106) in [Plana-Solutions/t3-plana](https://github.com/Plana-Solutions/t3-plana)
-5. 💪 Opened PR [#1582](https://github.com/nanocodexyz/nanocode/pull/1582) in [nanocodexyz/nanocode](https://github.com/nanocodexyz/nanocode)
-6. 💪 Opened PR [#333](https://github.com/nanocodexyz/nanocode-ts/pull/333) in [nanocodexyz/nanocode-ts](https://github.com/nanocodexyz/nanocode-ts)
+1. ❌ Closed PR [#1](https://github.com/Plana-Solutions/alchemy/pull/1) in [Plana-Solutions/alchemy](https://github.com/Plana-Solutions/alchemy)
+2. 🗣 Commented on [#1](https://github.com/Plana-Solutions/alchemy/pull/1#issuecomment-7895985290) in [Plana-Solutions/alchemy](https://github.com/Plana-Solutions/alchemy)
+3. ❌ Closed PR [#4310](https://github.com/alchemy-run/alchemy/pull/4310) in [alchemy-run/alchemy](https://github.com/alchemy-run/alchemy)
+4. 🗣 Commented on [#4310](https://github.com/alchemy-run/alchemy/pull/4310#issuecomment-7895984753) in [alchemy-run/alchemy](https://github.com/alchemy-run/alchemy)
+5. ❌ Closed PR [#2473](https://github.com/alchemy-run/distilled/pull/2473) in [alchemy-run/distilled](https://github.com/alchemy-run/distilled)
+6. 🗣 Commented on [#2473](https://github.com/alchemy-run/distilled/pull/2473#issuecomment-7895984299) in [alchemy-run/distilled](https://github.com/alchemy-run/distilled)
 <!--END_SECTION:activity-->
 
 ## GitHub Stats
