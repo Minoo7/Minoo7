@@ -24,12 +24,12 @@
 ![GitHub Contribution Graph](https://ghchart.rshah.org/Minoo7)
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#109](https://github.com/Plana-Solutions/t3-plana/pull/109) in [Plana-Solutions/t3-plana](https://github.com/Plana-Solutions/t3-plana)
-2. 🗣 Commented on [#106](https://github.com/Plana-Solutions/t3-plana/pull/106#issuecomment-7902750635) in [Plana-Solutions/t3-plana](https://github.com/Plana-Solutions/t3-plana)
-3. ❌ Closed PR [#1](https://github.com/Plana-Solutions/alchemy/pull/1) in [Plana-Solutions/alchemy](https://github.com/Plana-Solutions/alchemy)
-4. 🗣 Commented on [#1](https://github.com/Plana-Solutions/alchemy/pull/1#issuecomment-7895985290) in [Plana-Solutions/alchemy](https://github.com/Plana-Solutions/alchemy)
-5. ❌ Closed PR [#4310](https://github.com/alchemy-run/alchemy/pull/4310) in [alchemy-run/alchemy](https://github.com/alchemy-run/alchemy)
-6. 🗣 Commented on [#4310](https://github.com/alchemy-run/alchemy/pull/4310#issuecomment-7895984753) in [alchemy-run/alchemy](https://github.com/alchemy-run/alchemy)
+1. 🚀 Published release [Nanocode SDK 068926d74fbe](https://github.com/Plana-Solutions/alchemy/releases/tag/nanocode-sdk-068926d74fbe) in [Plana-Solutions/alchemy](https://github.com/Plana-Solutions/alchemy)
+2. 🚀 Published release [Nanocode SDK c7f676eb4bc2](https://github.com/Plana-Solutions/alchemy/releases/tag/nanocode-sdk-c7f676eb4bc2) in [Plana-Solutions/alchemy](https://github.com/Plana-Solutions/alchemy)
+3. 🎉 Merged PR [#1582](https://github.com/nanocodexyz/nanocode/pull/1582) in [nanocodexyz/nanocode](https://github.com/nanocodexyz/nanocode)
+4. 🎉 Merged PR [#1581](https://github.com/nanocodexyz/nanocode/pull/1581) in [nanocodexyz/nanocode](https://github.com/nanocodexyz/nanocode)
+5. 🎉 Merged PR [#1580](https://github.com/nanocodexyz/nanocode/pull/1580) in [nanocodexyz/nanocode](https://github.com/nanocodexyz/nanocode)
+6. 🎉 Merged PR [#333](https://github.com/nanocodexyz/nanocode-ts/pull/333) in [nanocodexyz/nanocode-ts](https://github.com/nanocodexyz/nanocode-ts)
 <!--END_SECTION:activity-->
 
 ## GitHub Stats
