@@ -24,9 +24,9 @@
 ![GitHub Contribution Graph](https://ghchart.rshah.org/Minoo7)
 
 <!--START_SECTION:activity-->
-1. 🚀 Published release [nanocode-ts 6c7052a (unmodified upstream)](https://github.com/Plana-Solutions/nanocode-ts/releases/tag/build-6c7052a) in [Plana-Solutions/nanocode-ts](https://github.com/Plana-Solutions/nanocode-ts)
-2. 💪 Opened PR [#1](https://github.com/Plana-Solutions/alchemy/pull/1) in [Plana-Solutions/alchemy](https://github.com/Plana-Solutions/alchemy)
-3. 🚀 Published release [Nanocode SDK 068926d74fbe](https://github.com/Plana-Solutions/alchemy/releases/tag/nanocode-sdk-068926d74fbe) in [Plana-Solutions/alchemy](https://github.com/Plana-Solutions/alchemy)
+1. ❗ Opened issue [#346](https://github.com/nanocodexyz/nanocode-ts/issues/346) in [nanocodexyz/nanocode-ts](https://github.com/nanocodexyz/nanocode-ts)
+2. 🚀 Published release [nanocode-ts 6c7052a (unmodified upstream)](https://github.com/Plana-Solutions/nanocode-ts/releases/tag/build-6c7052a) in [Plana-Solutions/nanocode-ts](https://github.com/Plana-Solutions/nanocode-ts)
+3. 💪 Opened PR [#1](https://github.com/Plana-Solutions/alchemy/pull/1) in [Plana-Solutions/alchemy](https://github.com/Plana-Solutions/alchemy)
 4. 🎉 Merged PR [#1582](https://github.com/nanocodexyz/nanocode/pull/1582) in [nanocodexyz/nanocode](https://github.com/nanocodexyz/nanocode)
 5. 🎉 Merged PR [#1581](https://github.com/nanocodexyz/nanocode/pull/1581) in [nanocodexyz/nanocode](https://github.com/nanocodexyz/nanocode)
 6. 🎉 Merged PR [#1580](https://github.com/nanocodexyz/nanocode/pull/1580) in [nanocodexyz/nanocode](https://github.com/nanocodexyz/nanocode)
